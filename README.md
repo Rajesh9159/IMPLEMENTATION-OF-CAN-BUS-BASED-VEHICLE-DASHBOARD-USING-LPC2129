@@ -1,39 +1,69 @@
-# IMPLEMENTATION-OF-CAN-BUS-BASED-VEHICLE-DASHBOARD-USING-LPC2129
-A major project demonstrating vehicle dashboard functions with three ARM7 LPC2129 microcontrollers communicating over the CAN bus.
-Features
+# IMPLEMENTATION OF CAN BUS BASED VEHICLE DASHBOARD USING LPC2129
 
-    Left and right indicator control using shifting LED patterns
-    Wiper movement demonstration using a servo motor
-    Dashboard status shown on a 20×4 LCD
-    Communication between controllers over CAN
+## Project Overview
 
-System Architecture
-Node 	Role 	Hardware
-Controller 1 	Transmitter 	Switches, 20×4 LCD
-Controller 2 	Indicator receiver 	8 onboard active-low LEDs
-Controller 3 	Wiper receiver 	Servo motor
-Working
+This project demonstrates a CAN Bus based vehicle dashboard system using three ARM7 LPC2129 microcontrollers. The controllers communicate with each other through the CAN (Controller Area Network) protocol to perform different vehicle dashboard operations.
 
-    The transmitter reads the physical switches.
-    It shows the selected operation on the LCD.
-    It sends the corresponding message over the CAN bus.
-    The indicator node or wiper node acts on the message.
+The system demonstrates indicator control, wiper movement, and dashboard status monitoring using Embedded C programming.
 
-Components Used
+## Features
 
-    3 × LPC2129 boards
-    CAN transceivers
-    20×4 alphanumeric LCD
-    Switches
-    8 onboard LEDs
-    Servo motor
+- Left and Right Indicator Control using shifting LED patterns.
+- Wiper Movement Demonstration using a Servo Motor.
+- Dashboard Status Display on a 20×4 LCD.
+- CAN Bus Communication between three LPC2129 controllers.
+- Switch-based operation control.
 
-Software
+## System Architecture
 
-    Embedded C
+The project consists of three LPC2129 microcontroller nodes.
 
-Author
-RAJESH G
+| Controller | Role | Hardware |
+|---|---|---|
+| Controller 1 | Transmitter | Switches, 20×4 LCD |
+| Controller 2 | Indicator Receiver | 8 Onboard Active-Low LEDs |
+| Controller 3 | Wiper Receiver | Servo Motor |
 
-Vector Institute, Chennai | Vector ID: V26CE1R1
-Course: Embedded System
+## Working Principle
+
+1. The transmitter controller reads the input from physical switches.
+2. Based on the selected switch, the corresponding operation is displayed on the 20×4 LCD.
+3. The transmitter sends the appropriate CAN message through the CAN bus.
+4. The indicator receiver receives the message and controls the left or right indicator using shifting LED patterns.
+5. The wiper receiver receives the corresponding message and controls the servo motor to demonstrate wiper movement.
+
+## Components Used
+
+- 3 × LPC2129 ARM7 Microcontroller Boards
+- CAN Transceivers
+- 20×4 Alphanumeric LCD
+- Input Switches
+- 8 Onboard Active-Low LEDs
+- Servo Motor
+
+## Software and Technologies
+
+- **Programming Language:** Embedded C
+- **Microcontroller:** ARM7 LPC2129
+- **Communication Protocol:** CAN Bus
+- **Development Platform:** Embedded System Development Environment
+
+## Applications
+
+- Automotive Dashboard Systems
+- Vehicle Indicator Control
+- Automatic Wiper Control
+- CAN-Based Embedded Communication
+- Automotive Embedded Systems
+
+## Author
+
+**RAJESH G**
+
+**Institute:** Vector Institute, Chennai  
+**Vector ID:** V26CE1R1  
+**Course:** Embedded System
+
+---
+
+*This project was developed as part of the Embedded System course at Vector Institute, Chennai.*
